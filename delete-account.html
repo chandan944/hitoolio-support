@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Delete Account – Hi Toolio</title>
+    <title>Account &amp; Data Deletion – Streakly (by Chandan Prajapati)</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -20,13 +20,27 @@
             background: #1a1a24;
             border: 1px solid #2a2a3a;
             border-radius: 16px;
-            max-width: 600px;
+            max-width: 620px;
             width: 100%;
             padding: 40px;
         }
-        .logo { font-size: 28px; font-weight: 700; color: #a78bfa; margin-bottom: 8px; }
-        .subtitle { color: #888; font-size: 14px; margin-bottom: 32px; }
-        h1 { font-size: 22px; color: #fff; margin-bottom: 24px; }
+        .logo { font-size: 28px; font-weight: 700; color: #a78bfa; margin-bottom: 6px; }
+        .subtitle { color: #9ca3af; font-size: 14px; margin-bottom: 24px; }
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+            font-size: 12.5px;
+            color: #c4b5fd;
+        }
+        .meta-pill {
+            background: #14141e;
+            border: 1px solid #2a2a3a;
+            padding: 6px 12px;
+            border-radius: 8px;
+        }
+        h1 { font-size: 22px; color: #fff; margin-bottom: 16px; }
         h2 { font-size: 16px; color: #c4b5fd; margin: 24px 0 12px; }
         p, li { font-size: 14px; line-height: 1.7; color: #b0b0c0; }
         ol { padding-left: 20px; margin-bottom: 16px; }
@@ -58,55 +72,73 @@
             border-radius: 10px;
             font-weight: 600;
             font-size: 14px;
-            margin-top: 20px;
+            margin-top: 14px;
             transition: background 0.2s;
         }
         .email-link:hover { background: #8b6ff0; }
-        .footer { margin-top: 32px; padding-top: 20px; border-top: 1px solid #2a2a3a; font-size: 12px; color: #666; }
+        .footer {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 1px solid #2a2a3a;
+            font-size: 12px;
+            color: #8b8fa3;
+            line-height: 1.6;
+        }
     </style>
 </head>
 <body>
     <div class="card">
-        <div class="logo">Hi Toolio</div>
-        <div class="subtitle">Account & Data Deletion</div>
+        <div class="logo">Streakly</div>
+        <div class="subtitle">Account &amp; Data Deletion · Published by Chandan Prajapati</div>
 
-        <h1>How to Delete Your Account</h1>
+        <div class="meta-bar">
+            <span class="meta-pill"><strong>App:</strong> Streakly</span>
+            <span class="meta-pill"><strong>Developer:</strong> Chandan Prajapati</span>
+            <span class="meta-pill"><strong>Package:</strong> com.max.toolkit</span>
+        </div>
 
-        <p>We respect your privacy and make it easy to delete your account and all associated data from Hi Toolio.</p>
+        <h1>How to Delete Your Streakly Account &amp; Data</h1>
 
-        <h2>Option 1: Delete from the App</h2>
+        <p>
+            <strong>Chandan Prajapati</strong> (developer of <strong>Streakly</strong>) respects your privacy and provides both in-app and web/email options to permanently delete your Streakly account and associated cloud data.
+        </p>
+
+        <h2>Option 1: Delete Directly Inside the Streakly App</h2>
         <ol>
-            <li>Open <strong>Hi Toolio</strong> on your device</li>
-            <li>Go to <strong>Settings</strong> (gear icon)</li>
-            <li>Tap <strong>Account</strong></li>
-            <li>Tap <strong>Delete Account & Data</strong></li>
-            <li>Confirm deletion when prompted</li>
+            <li>Open <strong>Streakly</strong> on your Android device</li>
+            <li>Tap the <strong>Settings</strong> tab (bottom navigation bar)</li>
+            <li>Under <strong>Account</strong>, tap <strong>Delete Account &amp; Data</strong></li>
+            <li>Confirm deletion when prompted to immediately remove your synced cloud records, revoke Google Sign-In access, and wipe local app data</li>
         </ol>
 
-        <h2>Option 2: Request via Email</h2>
-        <p>If you cannot access the app, send an email to the address below with the subject line <strong>"Delete My Account"</strong>. Include the email address associated with your Google Sign-In so we can locate your data.</p>
-        <a class="email-link" href="mailto:hiantigravity9@gmail.com?subject=Delete%20My%20Account&body=Please%20delete%20my%20account%20and%20all%20associated%20data.%0A%0AMy%20sign-in%20email%3A%20">📧 hiantigravity9@gmail.com</a>
+        <h2>Option 2: Request Deletion via Email (Without the App)</h2>
+        <p>
+            If you have already uninstalled Streakly or cannot sign in, send an email to the developer address below with the subject line <strong>"Delete My Streakly Account"</strong> and include the email address used with Google Sign-In so we can verify and purge your records.
+        </p>
+        <a class="email-link" href="mailto:hiantigravity9@gmail.com?subject=Delete%20My%20Streakly%20Account&amp;body=Please%20delete%20my%20Streakly%20account%20and%20all%20associated%20cloud%20data.%0A%0AMy%20Google%20Sign-In%20email%3A%20">hiantigravity9@gmail.com</a>
 
-        <h2>What Data Gets Deleted</h2>
-        <p>Upon account deletion, the following data is permanently removed within 30 days:</p>
+        <h2>Data Permanently Deleted</h2>
+        <p>When your account deletion request is processed, the following data is permanently deleted:</p>
         <ul class="data-list">
-            <li>Name and email address</li>
-            <li>User profile and photo URL</li>
-            <li>Cloud backup data (Google Drive)</li>
-            <li>Firestore synced data (notes, tasks, habits, expenses, etc.)</li>
-            <li>AI chat history</li>
-            <li>All other user-generated content</li>
+            <li>Google Sign-In profile metadata (display name, email address, and profile photo URL)</li>
+            <li>Public accountability snapshot and profile visibility settings</li>
+            <li>Synced public or cloud Diary Sanctuary posts and reaction records</li>
+            <li>Accountability Challenge (Experiment) participation records linked to your account</li>
+            <li>On-device habits, tasks, goals, notes, expenses, AI chats, and saved API keys (when deleted in-app or upon uninstall)</li>
         </ul>
 
         <div class="highlight">
-            <p><strong>Note:</strong> Data stored only on your device (local SQLite database, MMKV settings) is not transmitted to our servers and can be cleared by uninstalling the app.</p>
+            <p><strong>Local-First Storage Note:</strong> Habits, tasks, goals, expenses, notes, and AI keys are stored locally on your device unless you choose to sync community features or create encrypted Google Drive backups (which reside inside your own Google Drive AppData folder).</p>
         </div>
 
-        <h2>Data Retention</h2>
-        <p>After a deletion request, all server-side data is permanently deleted within <strong>30 days</strong>. No data is retained after this period.</p>
+        <h2>Retention Period</h2>
+        <p>
+            In-app deletions remove your synced server-side records immediately. Verified email deletion requests are completed within <strong>30 days</strong>, after which zero personal data is retained.
+        </p>
 
         <div class="footer">
-            <p>Hi Toolio · com.max.toolkit · © 2025</p>
+            <p><strong>App Name:</strong> Streakly · <strong>Package:</strong> com.max.toolkit · <strong>Developer:</strong> Chandan Prajapati</p>
+            <p>Support: hiantigravity9@gmail.com · © 2026 Chandan Prajapati</p>
         </div>
     </div>
 </body>
